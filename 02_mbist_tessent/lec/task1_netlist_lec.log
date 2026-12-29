@@ -1,0 +1,2259 @@
+                          CONFORMAL (R)
+                   Version 20.20-s200 (01-Feb-2021) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2020. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 2116 days old. You can download the latest version from http://downloads.cadence.com.
+
+// Command: read library ../../library/standard_cells/liberty/adk.lib -liberty -both
+// Parsing file ../../library/standard_cells/liberty/adk.lib ...
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:4)
+// Warning: (UDP3.2) Primitive has unspecified term(s) (occurrence:8)
+// Note: Read Liberty library successfully
+// Command: add notranslate modules ram_256x16A rom_512x16A -both
+// Warning: Golden library has been read. This command has no effect on existing library.
+// Warning: Revised library has been read. This command has no effect on existing library.
+// Command: read design -file ../mbist/mbist_file_list \
+//                      ../../library/memories/ram_256x16A.v_interface \
+//                      ../../library/memories/rom_512x16A.v \
+//                      -verilog -golden
+// Note: Process verilog command file ../mbist/mbist_file_list
+// Parsing file ../rtl/timescale.h ...
+// Parsing file ../rtl/accum_stat.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/alu_32.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/arb.v ...
+// Parsing file ../rtl/conv_subreg.v ...
+// Parsing file ../rtl/results_conv.h ...
+// Parsing file ../rtl/data_bus_mach.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/data_bus_mach.h ...
+// Parsing file ../rtl/data_sample_mux.v ...
+// Parsing file ../rtl/decode_i.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/digit_reg.v ...
+// Parsing file ../rtl/dma.v ...
+// Parsing file ../rtl/dma.h ...
+// Parsing file ../mbist/tsdb_outdir/dft_inserted_designs/dtmf_recvr_core_rtl1.dft_inserted_design/modified_rtl_files/dtmf_recvr_core.v ...
+// Parsing file ../rtl/execute_i.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/m16x16.v ...
+// Parsing file ../rtl/mult_32_dp.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/port_bus_mach.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/port_bus_mach.h ...
+// Parsing file ../rtl/power_manager.v ...
+// Parsing file ../rtl/prog_bus_mach.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/prog_bus_mach.h ...
+// Parsing file ../mbist/tsdb_outdir/dft_inserted_designs/dtmf_recvr_core_rtl1.dft_inserted_design/modified_rtl_files/ram_128x16_test.v ...
+// Parsing file ../mbist/tsdb_outdir/dft_inserted_designs/dtmf_recvr_core_rtl1.dft_inserted_design/modified_rtl_files/ram_256x16_test.v ...
+// Parsing file ../rtl/results_conv.v ...
+// Parsing file ../rtl/results_conv.h ...
+// Parsing file ../rtl/spi.v ...
+// Parsing file ../rtl/tdsp_core.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/tdsp_core_glue.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/tdsp_core_mach.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/tdsp_data_mux.v ...
+// Parsing file ../rtl/tdsp.h ...
+// Parsing file ../rtl/tdsp_ds_cs.v ...
+// Parsing file ../rtl/test_control.v ...
+// Parsing file ../rtl/ulaw_lin_conv.v ...
+// Parsing file ../../library/memories/pllclk.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_ijtag.instrument/dtmf_recvr_core_rtl1_tessent_sib_1.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_ijtag.instrument/dtmf_recvr_core_rtl1_tessent_sib_2.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_ijtag.instrument/dtmf_recvr_core_rtl1_tessent_sib_3.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_ijtag.instrument/dtmf_recvr_core_rtl1_tessent_sib_4.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_ijtag.instrument/dtmf_recvr_core_rtl1_tessent_tdr_sri_ctrl.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_bap.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c1_interface_m1.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c2_controller.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c2_interface_m1.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c3_controller.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c3_interface_m1.v ...
+// Parsing file ../mbist/tsdb_outdir/instruments/dtmf_recvr_core_rtl1_mbist.instrument/dtmf_recvr_core_rtl1_tessent_mbist_c3_interface_m1_MISR_STRAP.v ...
+// Parsing file ../../library/memories/ram_256x16A.v_interface ...
+// Parsing file ../../library/memories/rom_512x16A.v ...
+// Golden root module is set to 'dtmf_recvr_core'
+// Warning: (RTL1.1) Variable/signal is assigned by more than one concurrent statement (occurrence:2)
+// Warning: (RTL1.2) Variable/signal is assigned by multiple non-blocking assignments (occurrence:61)
+// Warning: (RTL1.4) Assignment with LHS bit width is greater than RHS bit width (occurrence:4)
+// Warning: (RTL1.5a) Assignment with RHS bit width is greater than LHS bit width (occurrence:9)
+// Warning: (RTL1.5b) Potential loss of RHS msb or carry-out bit (occurrence:13)
+// Warning: (RTL1.6) Blocking assignment is in sequential always block (occurrence:12)
+// Warning: (RTL1.7) Non-blocking assignment is in combinational always block (occurrence:128)
+// Warning: (RTL2.2) Variable is referenced but never assigned (occurrence:1)
+// Warning: (RTL2.5) Net is referenced without an assignment. Design verification will be based on set_undriven_signal setting (occurrence:3)
+// Warning: (RTL2.13) Undriven pin is detected (occurrence:9)
+// Warning: (RTL3.1) Variable/signal is unassigned in asynchronous set/reset (occurrence:16)
+// Warning: (RTL5.3) Case expressions/items are resized (occurrence:1)
+// Note: (RTL5.4) Partial case items are in full case statement (occurrence:1)
+// Note: (RTL5.5a) Default case item with non-X assignment(s) (occurrence:77)
+// Note: (RTL5.6) Case statement with no default (occurrence:37)
+// Note: (RTL5.7) Default case item with inconsistent assignment(s). (occurrence:47)
+// Warning: (RTL6.1a) X created due to default case item with X assignment(s) (occurrence:1)
+// Warning: (RTL7.10a) Comparison with different data sizes (occurrence:2)
+// Warning: (RTL7.10b) Ternary branches have different data sizes (occurrence:10)
+// Note: (RTL8.2) Latch(es) are inferred due to self assignment (occurrence:7)
+// Warning: (RTL8.3) Unreachable DFF/DLAT is removed (occurrence:4)
+// Warning: (RTL10) Both posedge and negedge are used in different always/process (occurrence:39)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:186)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:71)
+// Warning: (RTL19.1) Identifier is a reserved keyword and might conflict in designs with mixed languages (occurrence:11)
+// Warning: (RTL23) Flop with asynchronous hold might cause non-equivalence with synthesized netlist (occurrence:16)
+// Warning: (RTL25) Non-automatic task/function (occurrence:2)
+// Note: (VLG2.2a) Non-binary case item is used in casex statement (occurrence:5)
+// Note: (VLG9.2) The `define macro is used (occurrence:2533)
+// Warning: (DIR2.1) full_case directive is detected (occurrence:48)
+// Warning: (DIR2.2) parallel_case directive is detected (occurrence:48)
+// Warning: (DIR4.1) Design includes one or more HDL directives or pragmas that Conformal does not support (occurrence:68)
+// Warning: (DIR4.2) Design includes one or more HDL directives or pragmas that Conformal supports (occurrence:96)
+// Warning: (DIR6.1) Ignored compiler directive is detected (occurrence:7)
+// Warning: (DIR6.2) Supported compiler directive is detected (occurrence:6)
+// Warning: (IGN1.1) Initial construct is not supported. The entire initial construct will be ignored (occurrence:1)
+// Warning: (IGN2.1) Delay value(s) are ignored (occurrence:67)
+// Note: (HRC1.2) Module/entity is not translated (blackboxed) (occurrence:2)
+// Note: (HRC3.5b) Open output port connection is detected (occurrence:7)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:112)
+// Warning: (HRC3.16) A wire is declared, but not used in the module (occurrence:93)
+// Warning: Total black box modules referenced in Golden = 2
+// Warning: There are 9 undriven nets in Golden
+// Warning: There are 9 undriven pins in Golden
+// Note: Read VERILOG design successfully
+CPU time     : 0.20    seconds
+Elapse time  : 6       seconds
+Memory usage : 113.28  M bytes
+// Command: read design dtmf_recvr_core_postmbist.vg \
+//                      ../../library/memories/ram_256x16A.v_interface \
+//                      ../../library/memories/rom_512x16A.v \
+//                      -verilog -revised
+// Parsing file dtmf_recvr_core_postmbist.vg ...
+// Parsing file ../../library/memories/ram_256x16A.v_interface ...
+// Parsing file ../../library/memories/rom_512x16A.v ...
+// Revised root module is set to 'dtmf_recvr_core'
+// Warning: (RTL2.2) Variable is referenced but never assigned (occurrence:42)
+// Warning: (RTL2.5) Net is referenced without an assignment. Design verification will be based on set_undriven_signal setting (occurrence:142)
+// Warning: (RTL2.13) Undriven pin is detected (occurrence:143)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:999)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:17)
+// Warning: (RTL19.1) Identifier is a reserved keyword and might conflict in designs with mixed languages (occurrence:3)
+// Warning: (DIR6.1) Ignored compiler directive is detected (occurrence:2)
+// Warning: (DIR6.2) Supported compiler directive is detected (occurrence:4)
+// Note: (HRC1.2) Module/entity is not translated (blackboxed) (occurrence:2)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:157)
+// Warning: Total black box modules referenced in Revised = 2
+// Warning: There are 143 undriven nets in Revised
+// Warning: There are 143 undriven pins in Revised
+// Note: Read VERILOG design successfully
+CPU time     : 0.35    seconds
+Elapse time  : 6       seconds
+Memory usage : 118.22  M bytes
+// Command: set root module dtmf_recvr_core -both
+// Warning: Golden root module is already at 'dtmf_recvr_core'
+// Warning: Revised root module is already at 'dtmf_recvr_core'
+// Command: add pin constraints 0 scan_en -both
+// Command: add pin constraints 0 test_mode -both
+// Command: add pin constraints 0 ijtag_reset -both
+// Command: add pin constraints 0 ijtag_ce -both
+// Command: add pin constraints 0 ijtag_se -both
+// Command: add pin constraints 0 ijtag_ue -both
+// Command: add pin constraints 0 ijtag_sel -both
+// Command: add pin constraints 0 ijtag_si -both
+// Command: add ignored outputs ijtag_so -both
+// Command: add primary input ROM_512x16_0_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -pin -both
+// Command: add primary input RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -pin -both
+// Error: Pin 'RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not found in Revised
+// Command: add primary input RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -pin -both
+// Error: Pin 'RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not found in Revised
+// Command: add primary input RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -pin -both
+// Error: Pin 'RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not found in Revised
+// Command: add primary input RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -pin -both
+// Error: Pin 'RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not found in Revised
+// Command: add pin constraints 0 ROM_512x16_0_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -both
+// Command: add pin constraints 0 RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -both
+// Warning: 'RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not a primary input in module 'dtmf_recvr_core' in Revised
+// Command: add pin constraints 0 RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -both
+// Warning: 'RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not a primary input in module 'dtmf_recvr_core' in Revised
+// Command: add pin constraints 0 RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -both
+// Warning: 'RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not a primary input in module 'dtmf_recvr_core' in Revised
+// Command: add pin constraints 0 RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q -both
+// Warning: 'RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/BIST_INPUT_SELECT_reg/Q' is not a primary input in module 'dtmf_recvr_core' in Revised
+// Command: add primary input TEST_CONTROL_INST/test_mode -pin -both
+// Command: add pin constraints 0 TEST_CONTROL_INST/test_mode -both
+// Command: set system mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Warning: (F34) Converted 77 X assignment(s) as don't care(s)
+// (F39) Added 5 output Z gates
+// (F13) Converted 60 DFF(s) to DLAT(s) due to direct feedback
+// (F12) Converted 2 DFF(s) to DLAT(s) due to disabled clock port(s)
+// (F32) Created 6 Z gate(s) for floating net(s) and floating pin(s)
+// (F28) Converted 5 internal output port(s) to inout port(s)
+// Processing Revised ...
+// Modeling Revised ...
+// (F39) Added 5 output Z gates
+// (F13) Converted 60 DFF(s) to DLAT(s) due to direct feedback
+// (F12) Converted 2 DFF(s) to DLAT(s) due to disabled clock port(s)
+// (F28) Converted 143 internal output port(s) to inout port(s)
+CPU time     : 0.50    seconds
+Elapse time  : 6       seconds
+Memory usage : 154.89  M bytes
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 1278
+// Revised key points = 1208
+// Mapping key points ...
+// Warning: Golden has 12 unmapped key points
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    DLAT   Z      BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            40     36     968    44     10     5         1103    
+--------------------------------------------------------------------------------
+Revised           40     36     968    44     10     5         1103    
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF    DLAT   Z         Total   
+--------------------------------------------------------------------------------
+Unreachable       128    35     0         163     
+Not-mapped        6      0      6         12      
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DFF    DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       70     35        105     
+================================================================================
+// Warning: Key point mapping is incomplete
+// Command: add compared point -all
+// Warning: Golden has 6 unmapped key points which will not be compared
+// 1053 compared points added to compare list
+// Command: compare
+================================================================================
+Compared points      PO     DFF    DLAT   BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           30     781    40     1         852     
+--------------------------------------------------------------------------------
+Non-equivalent       6      132    4      4         146     
+--------------------------------------------------------------------------------
+Abort                0      55     0      0         55      
+================================================================================
+// Warning: 36 DFFs/DLATs have 1 disabled clock port: skipped data cone comparison
+CPU time     : 145.80  seconds
+Elapse time  : 152     seconds
+Memory usage : 265.32  M bytes
+// Command: report compare data -class nonequivalent -class abort
+Compared points are: Non-equivalent (reachable)
+  (G) + 66    PO   /scan_out[2]
+  (R) + 66    PO   /scan_out[2]
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 67    PO   /scan_out[1]
+  (R) + 67    PO   /scan_out[1]
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 68    PO   /scan_out[0]
+  (R) + 68    PO   /scan_out[0]
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 69    PO   /vcop
+  (R) + 69    PO   /vcop
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 70    PO   /vcom
+  (R) + 70    PO   /vcom
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 71    PO   /switch_en_out
+  (R) + 71    PO   /switch_en_out
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 133   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg
+  (R) + 211   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 8988  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$5
+  (R) + 5084  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8294__8246/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 134   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[5]
+  (R) + 210   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[5]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9077  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$6
+  (R) + 5417  NAND /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8416__6161/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 135   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[4]
+  (R) + 209   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[4]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9066  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$5
+  (R) + 5412  NAND /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8413__5115/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 136   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[3]
+  (R) + 208   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9054  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$4
+  (R) + 5394  NAND /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8402__6783/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 137   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[2]
+  (R) + 207   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9042  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$3
+  (R) + 5407  NAND /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8409__7098/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 138   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]
+  (R) + 206   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9030  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$2
+  (R) + 5385  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8400/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 139   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]
+  (R) + 205   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9016  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$1
+  (R) + 5390  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8401/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 140   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_INH_DATA_CMP_REG0_reg
+  (R) + 195   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_INH_DATA_CMP_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9150  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$64
+  (R) + 5367  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8364__3680/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 141   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_LOOP_CMD_REG0_reg
+  (R) + 196   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_LOOP_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9189  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$115
+  (R) + 5398  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8403__3680/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 143   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG0_reg
+  (R) + 192   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9350  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$169
+  (R) + 5194  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8299__1881/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 144   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG1_reg
+  (R) + 193   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9353  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$172
+  (R) + 5333  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8338__5122/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 145   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG3_reg
+  (R) + 194   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9356  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$175
+  (R) + 5276  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8319__6417/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 146   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG0_reg
+  (R) + 202   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9493  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$225
+  (R) + 5228  OR   /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8303__4733/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 147   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG1_reg
+  (R) + 203   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9495  MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$227
+  (R) + 5287  OR   /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8320__5477/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 148   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG3_reg
+  (R) + 204   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9498  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$230
+  (R) + 5291  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8331__8428/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 149   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_REG_SELECT_REG1_reg
+  (R) + 181   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_REG_SELECT_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9513  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$281
+  (R) + 5348  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8341__6131/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 150   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG0_reg
+  (R) + 182   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9607  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$332
+  (R) + 5300  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8332__5526/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 151   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg
+  (R) + 183   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9610  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$335
+  (R) + 5310  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8333__6783/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 152   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG0_reg
+  (R) + 184   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9681  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$386
+  (R) + 5402  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8406__1705/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 153   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG1_reg
+  (R) + 185   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9684  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$389
+  (R) + 5339  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8339__8246/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 154   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG0_reg
+  (R) + 200   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9779  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$440
+  (R) + 5320  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8336__2802/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 155   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg
+  (R) + 201   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9782  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$443
+  (R) + 5359  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8351__2346/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 156   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG0_reg
+  (R) + 197   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9900  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$499
+  (R) + 5327  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8337__1705/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 157   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG1_reg
+  (R) + 198   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9903  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$502
+  (R) + 5344  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8340__7098/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 158   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG3_reg
+  (R) + 199   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 9906  AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$505
+  (R) + 5371  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8390__1666/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 159   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg
+  (R) + 186   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10181 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$619
+  (R) + 5241  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8310__2883/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 160   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg
+  (R) + 187   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10184 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$622
+  (R) + 5161  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8297__7098/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 161   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG2_reg
+  (R) + 188   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG2_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10187 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$625
+  (R) + 5353  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8349__9945/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 162   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG3_reg
+  (R) + 189   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10190 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$628
+  (R) + 5211  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8301__5115/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 163   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG4_reg
+  (R) + 190   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG4_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10193 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$631
+  (R) + 5250  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8318__7410/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 164   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG5_reg
+  (R) + 191   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG5_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10196 AND  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/U$634
+  (R) + 5421  NOR  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_POINTER_CNTRL/g8443__1881/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 165   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[3]
+  (R) + 133   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10391 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$145/U$4
+  (R) + 4508  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2885/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 166   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[2]
+  (R) + 132   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10386 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$145/U$3
+  (R) + 4534  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2897/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 167   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[1]
+  (R) + 131   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10381 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$145/U$2
+  (R) + 4560  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2907/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 168   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[0]
+  (R) + 130   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10376 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$145/U$1
+  (R) + 4571  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2919/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 169   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]
+  (R) + 125   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10419 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$150/U$4
+  (R) + 4503  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2884/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 170   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]
+  (R) + 124   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10413 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$150/U$3
+  (R) + 4524  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2895/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 171   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]
+  (R) + 123   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10407 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$150/U$2
+  (R) + 4542  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2902/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 172   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]
+  (R) + 122   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10401 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$150/U$1
+  (R) + 4566  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2918/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 173   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[3]
+  (R) + 129   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10439 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$156/U$4
+  (R) + 4478  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2883/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 174   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[2]
+  (R) + 128   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10434 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$156/U$3
+  (R) + 4516  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2894/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 175   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[1]
+  (R) + 127   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10429 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$156/U$2
+  (R) + 4555  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2906/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 176   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[0]
+  (R) + 126   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10424 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$156/U$1
+  (R) + 4582  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2921/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 177   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]
+  (R) + 121   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10463 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$167/U$4
+  (R) + 4469  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2882/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 178   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]
+  (R) + 120   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10457 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$167/U$3
+  (R) + 4529  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2896/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 179   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]
+  (R) + 119   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10451 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$167/U$2
+  (R) + 4550  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2903/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 180   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]
+  (R) + 118   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10445 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/U$167/U$1
+  (R) + 4577  INV  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_ADD_GEN/g2920/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 192   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[1]
+  (R) + 214   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10635 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$76/U$2
+  (R) + 5453  OR   /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g1657__2346/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 193   DFF  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[0]
+  (R) + 213   DFF  /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 10631 MUX  /RAM_128x16_TEST_INST/dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$76/U$1
+  (R) + 5449  OR   /RAM_128x16_TEST_INST_dtmf_recvr_core_rtl1_tessent_mbist_c1_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g1656__2883/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 532   DFF  /RESULTS_CONV_INST/out_p2_reg[7]
+  (R) + 723   DFF  /RESULTS_CONV_INST_out_p2_reg[7]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 13282 OR   /RESULTS_CONV_INST/U$74/U$22
+  (R) + 21367 OR   /g109208/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 556   DFF  /RESULTS_CONV_INST/state_reg[3]
+  (R) + 823   DFF  /RESULTS_CONV_INST_state_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 13505 OR   /RESULTS_CONV_INST/U$116/U$49
+  (R) + 21056 OR   /g108512/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 557   DFF  /RESULTS_CONV_INST/state_reg[2]
+  (R) + 822   DFF  /RESULTS_CONV_INST_state_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 13496 OR   /RESULTS_CONV_INST/U$116/U$33
+  (R) + 20660 NAND /g108253/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 604   DFF  /TDSP_CORE_INST/TDSP_CORE_MACH_INST/tdsp_state_reg[2]
+  (R) + 1114  DFF  /TDSP_CORE_INST_TDSP_CORE_MACH_INST_tdsp_state_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 18609 OR   /TDSP_CORE_INST/TDSP_CORE_MACH_INST/U$1/U$19
+  (R) + 21310 NAND /g109014/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 606   DFF  /TDSP_CORE_INST/TDSP_CORE_MACH_INST/tdsp_state_reg[0]
+  (R) + 1112  DFF  /TDSP_CORE_INST_TDSP_CORE_MACH_INST_tdsp_state_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 18595 OR   /TDSP_CORE_INST/TDSP_CORE_MACH_INST/U$1/U$1
+  (R) + 21317 NAND /g109017/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 610   DFF  /TDSP_CORE_INST/TDSP_CORE_MACH_INST/phi_3_reg
+  (R) + 1108  DFF  /TDSP_CORE_INST_TDSP_CORE_MACH_INST_phi_3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 18636 OR   /TDSP_CORE_INST/TDSP_CORE_MACH_INST/U$20/U$1
+  (R) + 21282 NAND /g108972/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 689   DFF  /TDSP_CORE_INST/EXECUTE_INST/ov_flag_reg
+  (R) + 997   DFF  /TDSP_CORE_INST_EXECUTE_INST_ov_flag_reg/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 20739 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$94
+  (R) + 22116 MUX  /TDSP_CORE_INST_EXECUTE_INST_ov_flag_reg/U$4
+
+Compared points are: Abort (reachable)
+  (G) + 719   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[31]
+  (R) + 1030  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[31]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24491 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$32
+  (R) + 20569 INV  /g108202/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 720   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[30]
+  (R) + 1029  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[30]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24462 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$31
+  (R) + 20563 INV  /g108201/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 721   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[29]
+  (R) + 1028  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[29]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24426 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$30
+  (R) + 20552 INV  /g108200/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 722   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[28]
+  (R) + 1027  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[28]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24379 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$29
+  (R) + 20543 INV  /g108199/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 723   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[27]
+  (R) + 1026  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[27]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24325 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$28
+  (R) + 20533 INV  /g108198/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 724   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[26]
+  (R) + 1025  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[26]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24264 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$27
+  (R) + 20524 INV  /g108197/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 725   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[25]
+  (R) + 1024  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[25]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24196 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$26
+  (R) + 20513 INV  /g108196/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 726   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[24]
+  (R) + 1023  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[24]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24121 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$25
+  (R) + 20505 INV  /g108195/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 727   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[23]
+  (R) + 1022  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[23]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24039 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$24
+  (R) + 20494 INV  /g108194/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 728   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[22]
+  (R) + 1021  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[22]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23950 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$23
+  (R) + 20466 INV  /g108193/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 729   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[21]
+  (R) + 1020  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[21]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23854 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$22
+  (R) + 20456 INV  /g108192/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 730   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[20]
+  (R) + 1019  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[20]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23751 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$21
+  (R) + 20443 INV  /g108191/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 731   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[19]
+  (R) + 1018  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[19]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23641 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$20
+  (R) + 20436 INV  /g108190/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 732   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[18]
+  (R) + 1017  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[18]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23524 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$19
+  (R) + 20427 INV  /g108189/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 733   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[17]
+  (R) + 1016  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[17]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23400 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$18
+  (R) + 20418 INV  /g108188/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 734   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[16]
+  (R) + 1015  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[16]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23272 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$17
+  (R) + 20410 INV  /g108187/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 735   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[15]
+  (R) + 1014  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[15]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 23142 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$16
+  (R) + 20399 INV  /g108186/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 736   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[14]
+  (R) + 1013  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[14]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 22993 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$15
+  (R) + 20391 INV  /g108185/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 737   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[13]
+  (R) + 1012  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[13]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 22857 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$14
+  (R) + 20380 INV  /g108184/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 738   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[12]
+  (R) + 1011  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[12]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 22728 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$13
+  (R) + 20293 INV  /g108132/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 739   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[11]
+  (R) + 1010  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[11]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 22606 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$12
+  (R) + 20371 INV  /g108183/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 740   DFF  /TDSP_CORE_INST/EXECUTE_INST/p_reg[10]
+  (R) + 1009  DFF  /TDSP_CORE_INST_EXECUTE_INST_p_reg[10]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 22491 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$269/U$11
+  (R) + 20252 INV  /g108128/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 752   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[31]
+  (R) + 953   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[31]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26678 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$32
+  (R) + 21920 INV  /g111831/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 753   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[30]
+  (R) + 952   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[30]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26633 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$31
+  (R) + 17832 NAND /g107696/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 754   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[29]
+  (R) + 951   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[29]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26564 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$30
+  (R) + 17800 NAND /g107695/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 755   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[28]
+  (R) + 950   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[28]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26495 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$29
+  (R) + 21953 OR   /g111937/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 756   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[27]
+  (R) + 949   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[27]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26426 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$28
+  (R) + 21946 OR   /g111935/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 757   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[26]
+  (R) + 948   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[26]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26357 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$27
+  (R) + 21943 OR   /g111933/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 758   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[25]
+  (R) + 947   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[25]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26288 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$26
+  (R) + 21940 OR   /g111931/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 759   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[24]
+  (R) + 946   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[24]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26219 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$25
+  (R) + 21937 OR   /g111929/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 760   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[23]
+  (R) + 945   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[23]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26150 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$24
+  (R) + 17762 NAND /g107694/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 761   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[22]
+  (R) + 944   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[22]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26081 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$23
+  (R) + 21925 OR   /g111921/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 762   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[21]
+  (R) + 943   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[21]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 26012 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$22
+  (R) + 21934 OR   /g111927/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 763   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[20]
+  (R) + 942   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[20]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25943 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$21
+  (R) + 21931 OR   /g111925/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 764   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[19]
+  (R) + 941   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[19]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25874 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$20
+  (R) + 21928 OR   /g111923/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 765   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[18]
+  (R) + 940   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[18]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25805 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$19
+  (R) + 17862 NAND /g107700/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 766   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[17]
+  (R) + 939   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[17]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25736 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$18
+  (R) + 18175 NAND /g107736/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 767   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[16]
+  (R) + 938   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[16]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25667 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$17
+  (R) + 18199 NAND /g107737/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 768   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[15]
+  (R) + 937   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[15]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25598 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$16
+  (R) + 18415 NAND /g107776/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 769   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[14]
+  (R) + 936   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[14]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25529 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$15
+  (R) + 18153 NAND /g107735/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 770   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[13]
+  (R) + 935   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[13]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25460 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$14
+  (R) + 18130 NAND /g107734/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 771   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[12]
+  (R) + 934   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[12]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25391 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$13
+  (R) + 18108 NAND /g107733/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 772   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[11]
+  (R) + 933   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[11]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25322 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$12
+  (R) + 18084 NAND /g107732/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 773   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[10]
+  (R) + 932   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[10]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25253 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$11
+  (R) + 18062 NAND /g107731/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 774   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[9]
+  (R) + 931   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[9]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25184 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$10
+  (R) + 18038 NAND /g107730/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 775   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[8]
+  (R) + 930   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[8]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25115 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$9
+  (R) + 18219 NAND /g107738/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 776   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[7]
+  (R) + 929   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[7]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 25046 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$8
+  (R) + 17892 NAND /g107712/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 777   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[6]
+  (R) + 928   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[6]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24977 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$7
+  (R) + 17917 NAND /g107713/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 778   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[5]
+  (R) + 927   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[5]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24908 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$6
+  (R) + 18016 NAND /g107723/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 779   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[4]
+  (R) + 926   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[4]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24839 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$5
+  (R) + 17995 NAND /g107722/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 780   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[3]
+  (R) + 925   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[3]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24770 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$4
+  (R) + 17955 NAND /g107720/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 781   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[2]
+  (R) + 924   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[2]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24701 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$3
+  (R) + 17936 NAND /g107718/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 782   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[1]
+  (R) + 923   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[1]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24632 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$2
+  (R) + 17975 NAND /g107721/U$1
+
+Compared points are: Abort (reachable)
+  (G) + 783   DFF  /TDSP_CORE_INST/EXECUTE_INST/acc_reg[0]
+  (R) + 922   DFF  /TDSP_CORE_INST_EXECUTE_INST_acc_reg[0]/U$1
+Due to these  aborted points:
+[DATA]
+  (G) + 24563 MUX  /TDSP_CORE_INST/EXECUTE_INST/U$288/U$1
+  (R) + 21915 NAND /g111830/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 838   DFF  /TDSP_CORE_INST/DATA_BUS_MACH_INST/present_state_reg[2]
+  (R) + 882   DFF  /TDSP_CORE_INST_DATA_BUS_MACH_INST_present_state_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27776 OR   /TDSP_CORE_INST/DATA_BUS_MACH_INST/U$1/U$17
+  (R) + 21356 OR   /g109175/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 840   DFF  /TDSP_CORE_INST/DATA_BUS_MACH_INST/present_state_reg[0]
+  (R) + 880   DFF  /TDSP_CORE_INST_DATA_BUS_MACH_INST_present_state_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27761 OR   /TDSP_CORE_INST/DATA_BUS_MACH_INST/U$1/U$1
+  (R) + 21961 NAND /g111949/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 863   DFF  /TDSP_CORE_INST/PORT_BUS_MACH_INST/present_state_reg[2]
+  (R) + 1087  DFF  /TDSP_CORE_INST_PORT_BUS_MACH_INST_present_state_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27857 OR   /TDSP_CORE_INST/PORT_BUS_MACH_INST/U$1/U$17
+  (R) + 21828 OR   /g109626/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 865   DFF  /TDSP_CORE_INST/PORT_BUS_MACH_INST/present_state_reg[0]
+  (R) + 1085  DFF  /TDSP_CORE_INST_PORT_BUS_MACH_INST_present_state_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27843 OR   /TDSP_CORE_INST/PORT_BUS_MACH_INST/U$1/U$1
+  (R) + 21866 NAND /g109808/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 887   DFF  /ARB_INST/present_state_reg[2]
+  (R) + 627   DFF  /ARB_INST_present_state_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27946 OR   /ARB_INST/U$1/U$15
+  (R) + 21914 NOR  /g111794/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 888   DFF  /ARB_INST/present_state_reg[1]
+  (R) + 626   DFF  /ARB_INST_present_state_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27942 OR   /ARB_INST/U$1/U$8
+  (R) + 16116 INV  /g82058/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 889   DFF  /ARB_INST/present_state_reg[0]
+  (R) + 625   DFF  /ARB_INST_present_state_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27933 OR   /ARB_INST/U$1/U$1
+  (R) + 16105 NAND /g82060/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 890   DFF  /ARB_INST/tdsp_grant_reg
+  (R) + 615   DFF  /ARB_INST_tdsp_grant_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27950 OR   /ARB_INST/U$18
+  (R) + 16119 NAND /g82056/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 891   DFF  /ARB_INST/dma_grant_reg
+  (R) + 624   DFF  /ARB_INST_dma_grant_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 27952 NOR  /ARB_INST/U$23
+  (R) + 21877 NOR  /g110110/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 985   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg
+  (R) + 502   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28513 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$5
+  (R) + 8530  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8294/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 986   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[5]
+  (R) + 501   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[5]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28602 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$6
+  (R) + 8863  NAND /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8416/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 987   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[4]
+  (R) + 500   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[4]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28591 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$5
+  (R) + 8858  NAND /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8413/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 988   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[3]
+  (R) + 499   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28579 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$4
+  (R) + 8840  NAND /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8402/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 989   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[2]
+  (R) + 498   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28567 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$3
+  (R) + 8853  NAND /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8409/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 990   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]
+  (R) + 497   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28555 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$2
+  (R) + 8831  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8400/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 991   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]
+  (R) + 496   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28541 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$1
+  (R) + 8836  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8401/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 992   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_INH_DATA_CMP_REG0_reg
+  (R) + 486   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_INH_DATA_CMP_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28675 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$64
+  (R) + 8813  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8364/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 993   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_LOOP_CMD_REG0_reg
+  (R) + 487   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_LOOP_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28714 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$115
+  (R) + 8844  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8403/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 995   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG0_reg
+  (R) + 483   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28875 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$169
+  (R) + 8640  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8299/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 996   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG1_reg
+  (R) + 484   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28878 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$172
+  (R) + 8779  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8338/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 997   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG3_reg
+  (R) + 485   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_EDATA_CMD_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 28881 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$175
+  (R) + 8719  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8319/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 998   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG0_reg
+  (R) + 493   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29018 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$225
+  (R) + 8673  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8303/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 999   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG1_reg
+  (R) + 494   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29020 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$227
+  (R) + 8732  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8320/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1000  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG3_reg
+  (R) + 495   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_WDATA_CMD_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29023 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$230
+  (R) + 8736  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8331/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1001  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_REG_SELECT_REG1_reg
+  (R) + 472   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_REG_SELECT_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29038 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$281
+  (R) + 8794  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8341/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1002  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG0_reg
+  (R) + 473   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29132 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$332
+  (R) + 8746  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8332/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1003  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg
+  (R) + 474   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29135 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$335
+  (R) + 8756  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8333/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1004  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG0_reg
+  (R) + 475   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29206 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$386
+  (R) + 8848  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8406/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1005  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG1_reg
+  (R) + 476   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_Y1_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29209 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$389
+  (R) + 8785  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8339/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1006  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG0_reg
+  (R) + 491   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29304 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$440
+  (R) + 8766  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8336/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1007  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg
+  (R) + 492   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29307 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$443
+  (R) + 8805  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8351/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1008  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG0_reg
+  (R) + 488   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29425 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$499
+  (R) + 8773  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8337/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1009  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG1_reg
+  (R) + 489   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29428 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$502
+  (R) + 8790  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8340/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1010  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG3_reg
+  (R) + 490   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_NEXT_CONDITIONS_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29431 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$505
+  (R) + 8817  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8390/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1011  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg
+  (R) + 477   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29706 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$619
+  (R) + 8687  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8310/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1012  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg
+  (R) + 478   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29709 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$622
+  (R) + 8608  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8297/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1013  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG2_reg
+  (R) + 479   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG2_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29712 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$625
+  (R) + 8799  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8349/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1014  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG3_reg
+  (R) + 480   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG3_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29715 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$628
+  (R) + 8657  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8301/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1015  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG4_reg
+  (R) + 481   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG4_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29718 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$631
+  (R) + 8696  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8318/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1016  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG5_reg
+  (R) + 482   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG5_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29721 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/U$634
+  (R) + 8867  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_POINTER_CNTRL/g8443/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1017  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[3]
+  (R) + 424   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29910 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$145/U$4
+  (R) + 7962  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2887/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1018  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[2]
+  (R) + 423   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29905 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$145/U$3
+  (R) + 7988  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2899/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1019  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[1]
+  (R) + 422   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29900 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$145/U$2
+  (R) + 8014  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2909/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1020  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[0]
+  (R) + 421   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BY_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29895 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$145/U$1
+  (R) + 8025  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2921/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1021  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]
+  (R) + 416   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29938 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$150/U$4
+  (R) + 7957  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2886/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1022  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]
+  (R) + 415   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29932 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$150/U$3
+  (R) + 7978  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2897/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1023  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]
+  (R) + 414   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29926 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$150/U$2
+  (R) + 7996  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2904/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1024  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]
+  (R) + 413   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29920 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$150/U$1
+  (R) + 8020  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2920/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1025  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[3]
+  (R) + 420   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29958 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$156/U$4
+  (R) + 7932  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2885/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1026  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[2]
+  (R) + 419   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29953 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$156/U$3
+  (R) + 7970  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2896/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1027  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[1]
+  (R) + 418   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29948 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$156/U$2
+  (R) + 8009  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2908/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1028  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[0]
+  (R) + 417   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/BX_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29943 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$156/U$1
+  (R) + 8036  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2923/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1029  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]
+  (R) + 412   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29982 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$167/U$4
+  (R) + 7923  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2884/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1030  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]
+  (R) + 411   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29976 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$167/U$3
+  (R) + 7983  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2898/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1031  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]
+  (R) + 410   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29970 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$167/U$2
+  (R) + 8004  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2905/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1032  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]
+  (R) + 409   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 29964 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/U$167/U$1
+  (R) + 8031  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_ADD_GEN/g2922/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1044  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[1]
+  (R) + 505   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30092 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$76/U$2
+  (R) + 8899  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g1657/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1045  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[0]
+  (R) + 504   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_B_CNTR_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30088 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$76/U$1
+  (R) + 8895  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c2_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g1656/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1107  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg
+  (R) + 565   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/LAST_STATE_DONE_REG_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30529 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$5
+  (R) + 9284  AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1159/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1108  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]
+  (R) + 564   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30559 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$2
+  (R) + 9280  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1157/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1109  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]
+  (R) + 563   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/INST_POINTER_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30551 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$11/U$1
+  (R) + 9275  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1156/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1112  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg
+  (R) + 567   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_ADD_X1_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30578 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$28
+  (R) + 9289  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1162/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1115  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg
+  (R) + 568   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_OP_SELECT_CMD_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30591 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$40
+  (R) + 9295  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1164/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1119  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg
+  (R) + 566   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG0_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30613 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$74
+  (R) + 9291  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1163/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1120  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg
+  (R) + 569   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/EXECUTE_BRANCH_POINTER_REG1_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30616 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/U$77
+  (R) + 9299  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_POINTER_CNTRL/g1166/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1125  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]
+  (R) + 546   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30804 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$151/U$4
+  (R) + 9137  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2704/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1126  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]
+  (R) + 545   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30798 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$151/U$3
+  (R) + 9155  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2711/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1127  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]
+  (R) + 544   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30792 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$151/U$2
+  (R) + 9161  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2716/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1128  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]
+  (R) + 543   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AY_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30786 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$151/U$1
+  (R) + 9183  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2722/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1134  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[4]
+  (R) + 542   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[4]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30859 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$168/U$5
+  (R) + 9119  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2699/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1135  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]
+  (R) + 541   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[3]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30853 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$168/U$4
+  (R) + 9143  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2705/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1136  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]
+  (R) + 540   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[2]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30847 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$168/U$3
+  (R) + 9149  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2710/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1137  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]
+  (R) + 539   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30841 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$168/U$2
+  (R) + 9167  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2717/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1138  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]
+  (R) + 538   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/AX_ADD_REG_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30835 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/U$168/U$1
+  (R) + 9173  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_ADD_GEN/g2721/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1143  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_SIGNAL_GEN/LAST_TICK_REG_reg
+  (R) + 574   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_SIGNAL_GEN/LAST_TICK_REG_reg/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30907 AND  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_SIGNAL_GEN/U$54
+  (R) + 9345  NOR  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_SIGNAL_GEN/g852/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1146  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_A_CNTR_reg[1]
+  (R) + 571   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_A_CNTR_reg[1]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30949 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$83/U$2
+  (R) + 9323  OR   /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g751/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1147  DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_A_CNTR_reg[0]
+  (R) + 570   DFF  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/LOOP_A_CNTR_reg[0]/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 30945 MUX  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/U$83/U$1
+  (R) + 9315  INV  /dtmf_recvr_core_rtl1_tessent_mbist_c3_controller_inst/MBISTPG_REPEAT_LOOP_CNTRL/g749/U$1
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1180  DLAT /RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+  (R) + 1115  DLAT /RAM_128x16_TEST_INST_RAM_128x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 11119 OR   /RAM_128x16_TEST_INST/RAM_128x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+  (R) + 4275  OR   /RAM_128x16_TEST_INST_RAM_128x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1181  DLAT /RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+  (R) + 1117  DLAT /RAM_256x16_TEST_INST_1_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 11838 OR   /RAM_256x16_TEST_INST_1/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+  (R) + 6260  OR   /RAM_256x16_TEST_INST_1_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1182  DLAT /RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+  (R) + 1118  DLAT /RAM_256x16_TEST_INST_2_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 12177 OR   /RAM_256x16_TEST_INST_2/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+  (R) + 6713  OR   /RAM_256x16_TEST_INST_2_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1183  DLAT /RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+  (R) + 1119  DLAT /RAM_256x16_TEST_INST_3_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/U$1
+Due to these Non-equivalent points:
+[DATA]
+  (G) + 12532 OR   /RAM_256x16_TEST_INST_3/RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+  (R) + 7092  OR   /RAM_256x16_TEST_INST_3_RAM_256x16_INST_interface_inst/tessent_persistent_cell_GATING_BIST_CLK/sttb_$U1/udp1/sttb_ins
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1259  BBOX /RAM_128x16_TEST_INST/RAM_128x16_INST
+  (R) + 1194  BBOX /RAM_128x16_TEST_INST_RAM_128x16_INST
+Due to these Non-equivalent points:
+[INPUT]
+  (G) + 1668  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/CEN
+  (R) + 3168  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/CEN
+
+[INPUT]
+  (G) + 1669  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/WEN
+  (R) + 3187  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/WEN
+
+[INPUT]
+  (G) + 1670  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[7]
+  (R) + 3194  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[7]
+
+[INPUT]
+  (G) + 8367  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[6]
+  (R) + 3283  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[6]
+
+[INPUT]
+  (G) + 8369  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[5]
+  (R) + 3290  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[5]
+
+[INPUT]
+  (G) + 8371  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[4]
+  (R) + 3298  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[4]
+
+[INPUT]
+  (G) + 8376  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[3]
+  (R) + 3305  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[3]
+
+[INPUT]
+  (G) + 8381  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[2]
+  (R) + 3312  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[2]
+
+[INPUT]
+  (G) + 8386  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[1]
+  (R) + 3320  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[1]
+
+[INPUT]
+  (G) + 8391  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/A[0]
+  (R) + 3329  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/A[0]
+
+[INPUT]
+  (G) + 8434  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[15]
+  (R) + 3554  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[15]
+
+[INPUT]
+  (G) + 8451  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[14]
+  (R) + 3587  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[14]
+
+[INPUT]
+  (G) + 8465  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[13]
+  (R) + 3620  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[13]
+
+[INPUT]
+  (G) + 8479  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[12]
+  (R) + 3654  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[12]
+
+[INPUT]
+  (G) + 8492  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[11]
+  (R) + 3685  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[11]
+
+[INPUT]
+  (G) + 8505  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[10]
+  (R) + 3718  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[10]
+
+[INPUT]
+  (G) + 8518  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[9]
+  (R) + 3749  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[9]
+
+[INPUT]
+  (G) + 8531  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[8]
+  (R) + 3780  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[8]
+
+[INPUT]
+  (G) + 8544  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[7]
+  (R) + 3811  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[7]
+
+[INPUT]
+  (G) + 8557  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[6]
+  (R) + 3839  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[6]
+
+[INPUT]
+  (G) + 8570  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[5]
+  (R) + 3866  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[5]
+
+[INPUT]
+  (G) + 8583  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[4]
+  (R) + 3894  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[4]
+
+[INPUT]
+  (G) + 8596  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[3]
+  (R) + 3922  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[3]
+
+[INPUT]
+  (G) + 8609  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[2]
+  (R) + 3950  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[2]
+
+[INPUT]
+  (G) + 8622  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[1]
+  (R) + 3977  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[1]
+
+[INPUT]
+  (G) + 8635  BUF  /RAM_128x16_TEST_INST/RAM_128x16_INST/D[0]
+  (R) + 4003  BUF  /RAM_128x16_TEST_INST_RAM_128x16_INST/D[0]
+
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1260  BBOX /RAM_256x16_TEST_INST_1/RAM_256x16_INST
+  (R) + 1195  BBOX /RAM_256x16_TEST_INST_1_RAM_256x16_INST
+Due to these Non-equivalent points:
+[INPUT]
+  (G) + 2903  BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/CEN
+  (R) + 5599  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/CEN
+
+[INPUT]
+  (G) + 2904  BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/WEN
+  (R) + 5618  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/WEN
+
+[INPUT]
+  (G) + 11127 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[7]
+  (R) + 5637  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[7]
+
+[INPUT]
+  (G) + 11130 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[6]
+  (R) + 5647  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[6]
+
+[INPUT]
+  (G) + 11133 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[5]
+  (R) + 5657  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[5]
+
+[INPUT]
+  (G) + 11136 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[4]
+  (R) + 5666  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[4]
+
+[INPUT]
+  (G) + 11139 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[3]
+  (R) + 5675  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[3]
+
+[INPUT]
+  (G) + 11142 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[2]
+  (R) + 5685  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[2]
+
+[INPUT]
+  (G) + 11145 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[1]
+  (R) + 5694  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[1]
+
+[INPUT]
+  (G) + 11148 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/A[0]
+  (R) + 5707  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/A[0]
+
+[INPUT]
+  (G) + 11296 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[15]
+  (R) + 5856  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[15]
+
+[INPUT]
+  (G) + 11301 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[14]
+  (R) + 5862  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[14]
+
+[INPUT]
+  (G) + 11307 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[13]
+  (R) + 5866  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[13]
+
+[INPUT]
+  (G) + 11313 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[12]
+  (R) + 5877  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[12]
+
+[INPUT]
+  (G) + 11319 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[11]
+  (R) + 5886  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[11]
+
+[INPUT]
+  (G) + 11325 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[10]
+  (R) + 5922  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[10]
+
+[INPUT]
+  (G) + 11331 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[9]
+  (R) + 5932  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[9]
+
+[INPUT]
+  (G) + 11337 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[8]
+  (R) + 5940  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[8]
+
+[INPUT]
+  (G) + 11343 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[7]
+  (R) + 5947  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[7]
+
+[INPUT]
+  (G) + 11349 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[6]
+  (R) + 5955  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[6]
+
+[INPUT]
+  (G) + 11355 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[5]
+  (R) + 5965  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[5]
+
+[INPUT]
+  (G) + 11361 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[4]
+  (R) + 5974  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[4]
+
+[INPUT]
+  (G) + 11367 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[3]
+  (R) + 5983  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[3]
+
+[INPUT]
+  (G) + 11373 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[2]
+  (R) + 5993  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[2]
+
+[INPUT]
+  (G) + 11379 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[1]
+  (R) + 6000  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[1]
+
+[INPUT]
+  (G) + 11385 BUF  /RAM_256x16_TEST_INST_1/RAM_256x16_INST/D[0]
+  (R) + 6006  BUF  /RAM_256x16_TEST_INST_1_RAM_256x16_INST/D[0]
+
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1261  BBOX /RAM_256x16_TEST_INST_2/RAM_256x16_INST
+  (R) + 1196  BBOX /RAM_256x16_TEST_INST_2_RAM_256x16_INST
+Due to these Non-equivalent points:
+[INPUT]
+  (G) + 2982  BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/CEN
+  (R) + 6374  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/CEN
+
+[INPUT]
+  (G) + 2983  BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/WEN
+  (R) + 6380  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/WEN
+
+[INPUT]
+  (G) + 11843 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[7]
+  (R) + 6382  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[7]
+
+[INPUT]
+  (G) + 11845 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[6]
+  (R) + 6384  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[6]
+
+[INPUT]
+  (G) + 11847 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[5]
+  (R) + 6386  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[5]
+
+[INPUT]
+  (G) + 11849 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[4]
+  (R) + 6388  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[4]
+
+[INPUT]
+  (G) + 11851 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[3]
+  (R) + 6391  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[3]
+
+[INPUT]
+  (G) + 11853 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[2]
+  (R) + 6393  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[2]
+
+[INPUT]
+  (G) + 11855 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[1]
+  (R) + 6395  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[1]
+
+[INPUT]
+  (G) + 11857 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/A[0]
+  (R) + 6398  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/A[0]
+
+[INPUT]
+  (G) + 11859 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[15]
+  (R) + 6413  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[15]
+
+[INPUT]
+  (G) + 11861 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[14]
+  (R) + 6420  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[14]
+
+[INPUT]
+  (G) + 11863 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[13]
+  (R) + 6425  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[13]
+
+[INPUT]
+  (G) + 11865 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[12]
+  (R) + 6430  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[12]
+
+[INPUT]
+  (G) + 11867 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[11]
+  (R) + 6435  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[11]
+
+[INPUT]
+  (G) + 11869 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[10]
+  (R) + 6440  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[10]
+
+[INPUT]
+  (G) + 11871 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[9]
+  (R) + 6445  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[9]
+
+[INPUT]
+  (G) + 11873 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[8]
+  (R) + 6450  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[8]
+
+[INPUT]
+  (G) + 11875 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[7]
+  (R) + 6455  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[7]
+
+[INPUT]
+  (G) + 11877 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[6]
+  (R) + 6460  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[6]
+
+[INPUT]
+  (G) + 11879 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[5]
+  (R) + 6465  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[5]
+
+[INPUT]
+  (G) + 11881 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[4]
+  (R) + 6470  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[4]
+
+[INPUT]
+  (G) + 11883 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[3]
+  (R) + 6475  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[3]
+
+[INPUT]
+  (G) + 11885 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[2]
+  (R) + 6480  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[2]
+
+[INPUT]
+  (G) + 11887 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[1]
+  (R) + 6485  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[1]
+
+[INPUT]
+  (G) + 11889 BUF  /RAM_256x16_TEST_INST_2/RAM_256x16_INST/D[0]
+  (R) + 6490  BUF  /RAM_256x16_TEST_INST_2_RAM_256x16_INST/D[0]
+
+
+Compared points are: Non-equivalent (reachable)
+  (G) + 1262  BBOX /RAM_256x16_TEST_INST_3/RAM_256x16_INST
+  (R) + 1197  BBOX /RAM_256x16_TEST_INST_3_RAM_256x16_INST
+Due to these Non-equivalent points:
+[INPUT]
+  (G) + 3061  BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/CEN
+  (R) + 6775  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/CEN
+
+[INPUT]
+  (G) + 3062  BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/WEN
+  (R) + 6781  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/WEN
+
+[INPUT]
+  (G) + 12214 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[7]
+  (R) + 6784  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[7]
+
+[INPUT]
+  (G) + 12216 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[6]
+  (R) + 6786  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[6]
+
+[INPUT]
+  (G) + 12218 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[5]
+  (R) + 6788  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[5]
+
+[INPUT]
+  (G) + 12220 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[4]
+  (R) + 6790  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[4]
+
+[INPUT]
+  (G) + 12222 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[3]
+  (R) + 6792  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[3]
+
+[INPUT]
+  (G) + 12224 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[2]
+  (R) + 6795  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[2]
+
+[INPUT]
+  (G) + 12226 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[1]
+  (R) + 6797  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[1]
+
+[INPUT]
+  (G) + 12228 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/A[0]
+  (R) + 6799  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/A[0]
+
+[INPUT]
+  (G) + 12230 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[15]
+  (R) + 6812  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[15]
+
+[INPUT]
+  (G) + 12232 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[14]
+  (R) + 6818  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[14]
+
+[INPUT]
+  (G) + 12234 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[13]
+  (R) + 6822  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[13]
+
+[INPUT]
+  (G) + 12236 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[12]
+  (R) + 6826  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[12]
+
+[INPUT]
+  (G) + 12238 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[11]
+  (R) + 6830  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[11]
+
+[INPUT]
+  (G) + 12240 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[10]
+  (R) + 6834  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[10]
+
+[INPUT]
+  (G) + 12242 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[9]
+  (R) + 6838  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[9]
+
+[INPUT]
+  (G) + 12244 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[8]
+  (R) + 6843  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[8]
+
+[INPUT]
+  (G) + 12246 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[7]
+  (R) + 6847  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[7]
+
+[INPUT]
+  (G) + 12248 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[6]
+  (R) + 6851  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[6]
+
+[INPUT]
+  (G) + 12250 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[5]
+  (R) + 6855  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[5]
+
+[INPUT]
+  (G) + 12252 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[4]
+  (R) + 6859  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[4]
+
+[INPUT]
+  (G) + 12254 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[3]
+  (R) + 6863  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[3]
+
+[INPUT]
+  (G) + 12256 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[2]
+  (R) + 6867  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[2]
+
+[INPUT]
+  (G) + 12258 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[1]
+  (R) + 6871  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[1]
+
+[INPUT]
+  (G) + 12260 BUF  /RAM_256x16_TEST_INST_3/RAM_256x16_INST/D[0]
+  (R) + 6875  BUF  /RAM_256x16_TEST_INST_3_RAM_256x16_INST/D[0]
+
+
+146 Non-equivalent point(s) reported
+55 Abort point(s) reported
+201 compared point(s) reported
+================================================================================
+Compared points      PO     DFF    DLAT   BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           30     781    40     1         852     
+--------------------------------------------------------------------------------
+Non-equivalent       6      132    4      4         146     
+--------------------------------------------------------------------------------
+Abort                0      55     0      0         55      
+================================================================================
+// Command: exit -f

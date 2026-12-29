@@ -1,0 +1,15 @@
+# EDA generated databases, binary waveforms, and temporary files
+*.wlf
+*.vcd
+*.shm/
+*.trn
+*.dsn
+*.db
+fv/
+tsdb_outdir/
+simulation_outdir/
+Inca_libs*/
+.simvision/
+*.history
+*.log~
+*.swp

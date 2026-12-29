@@ -1,0 +1,85 @@
+# Cadence Xcelium Serial Shift FULLSCAN ATPG Simulation Log Excerpt (dtmf_recvr_core)
+
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Nov 21, 2026 at 22:51:05 IST
+xrun
+	+vcd
+	+define+sim
+	+vcd
+	+define+sim
+	+access+rwc
+	+xmstatus
+	+xm64bit
+	+TESTFILE1=dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.scan.ex1.ts1.verilog
+	+TESTFILE2=dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.logic.ex1.ts2.verilog
+	+HEARTBEAT
+	+FAILSET
+	+xmtimescale+1ns/1ps
+	+xmoverride_timescale
+	+xmseq_udp_delay+2ps
+	+libext+.v+.V+.z+.Z+.gz
+	+xmlibdirname+dtmf_recvr_core_atpg/Inca_libs_19_41_37
+	-l dtmf_recvr_core_atpg/ncverilog_FULLSCAN_serial.log
+	-v ./include_libraries.v
+	dtmf_recvr_core_atpg/dtmf_recvr_core.test_netlist.v
+	dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.mainsim.v
+
+   User defined plus("+") options:
+	+vcd
+	+vcd
+	+TESTFILE1=dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.scan.ex1.ts1.verilog
+	+TESTFILE2=dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.logic.ex1.ts2.verilog
+	+HEARTBEAT
+	+FAILSET
+
+xrun: *W,LEXTSF: Unknown suffix (.z) found in a libext option.  The suffixes will be mapped to Verilog.
+xrun: *W,LEXTSF: Unknown suffix (.Z) found in a libext option.  The suffixes will be mapped to Verilog.
+xrun: *W,LEXTSF: Unknown suffix (.gz) found in a libext option.  The suffixes will be mapped to Verilog.
+
+... [11934 intermediate lines omitted for repository conciseness; total lines = 12014] ...
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.1  Relative Cycle: 316116  Time: 25342000000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.2  Relative Cycle: 316445  Time: 25368320000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.3  Relative Cycle: 316445  Time: 25368320000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-211): Simulating Test: 956  Odometer: 1.2.1.71.1.4  Relative Cycle: 316446  Time: 25368400000.00 ps  Relative Scan: 957  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.5  Relative Cycle: 316775  Time: 25394720000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.6  Relative Cycle: 316775  Time: 25394720000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-202): Simulating Test: 956  Odometer: 1.2.1.71.1.7  Relative Cycle: 316776  Time: 25394800000.00 ps  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-211): Simulating Test: 956  Odometer: 1.2.1.71.1.8  Relative Cycle: 316777  Time: 25394880000.00 ps  Relative Scan: 958  Tests Passed 955 of 955, Failed 0. 
+
+INFO (TVE-201): Simulation complete on vector file: dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.logic.ex1.ts2.verilog 
+
+INFO (TVE-210): Results for vector file: dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.data.logic.ex1.ts2.verilog 
+                      Number of Cycles:           317106 
+                      Number of Tests:            955 
+                        - Passed Tests:           955 
+                        - Failed Tests:           0 
+                      Number of Compares:         1632707 
+                        - Good Compares:          1632707 
+                        - Miscompares:            0 
+                      Time:                       25421280000.00 ps 
+
+
+INFO (TVE-209): Cumulative Results: 
+                      Number of Files Simulated:  2 
+                      Total Number of Cycles:     317766 
+                      Total Number of Tests:      956 
+                        - Total Passed Tests:     956 
+                        - Total Failed Tests:     0 
+                      Total Number of Compares:   1634428 
+                        - Total Good Compares:    1634428 
+                        - Total Miscompares:      0 
+
+Simulation complete via $finish(1) at time 25421280 NS + 0
+./dtmf_recvr_core_atpg/testresults_serial/verilog/VER.FULLSCAN.dtmf_recvr_core_atpg.mainsim.v:332       $finish; 
+xcelium> exit
+xmsim: Memory Usage - Final: 91.9M, Peak: 91.9M, Peak virtual: 375.5M
+xmsim: CPU Usage - 4.3s system + 186.0s user = 190.3s total (197.9s, 96.2% cpu)
+TOOL:	xrun(64)	20.09-s012: Exiting on Nov 21, 2026 at 22:54:24 IST  (total: 00:03:19)
